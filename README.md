@@ -472,7 +472,7 @@ or MMD. If it is not, leave the default alone.
 ### Two models from the community
 
 The bundle also carries two models trained by **hartschteiler** on
-[eroScripts](https://discuss.eroscripts.com/t/temu-tcode-3d-emulator/341132)'s
+[eroScripts](https://discuss.eroscripts.com/)'s
 forum and shared there as a standalone bundle: `0.6.0-Community` (their
 `V3-lagfit` trunk, epoch 30) and `0.6.0-Community-v3fine` (their `TestV3fine`,
 epoch 5, which is what their launcher runs).

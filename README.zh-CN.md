@@ -202,7 +202,7 @@ frost 用 canvas 而不是对视频用 `filter: blur()`，只有一个原因，�
 ### 两个来自社区的模型
 
 模型包里还带着两个由 **hartschteiler** 训练的模型，他在
-[eroScripts](https://discuss.eroscripts.com/t/temu-tcode-3d-emulator/341132) 的论坛上训练并作为独立模型包分享：`0.6.0-Community`（他的 `V3-lagfit` 主干，epoch 30）和 `0.6.0-Community-v3fine`（他的 `TestV3fine`，epoch 5，也就是他的启动脚本实际跑的那个）。
+[eroScripts](https://discuss.eroscripts.com/) 的论坛上训练并作为独立模型包分享：`0.6.0-Community`（他的 `V3-lagfit` 主干，epoch 30）和 `0.6.0-Community-v3fine`（他的 `TestV3fine`，epoch 5，也就是他的启动脚本实际跑的那个）。
 
 在他自己的留出集上——600 个片段、约 200 小时的免费脚本——他报告说平均值好过他训练时对照的 `v0.6.0` 臂：`corr` 从 0.554 到 0.620，`mae` 从 18.6 到 16.9，`kappa` 从 0.559 到 0.589。请把那些数字读成*他的*测量、在*他的*留出集上；这里没有一件事重跑过它，也无法和上面那张 anime 表相比。
 
